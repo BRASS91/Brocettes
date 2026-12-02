@@ -1,6 +1,6 @@
 [
-  { "id": "harpers", "name": "The Harpers", "type": "Secret network", "standing": "interested in the party",
-    "description": "Loosely linked cells that oppose tyranny. Sister Garaele is a member. They've taken an interest in the party after the goblins, the lost mine and the creature beneath the manor.", "members": ["sister-garaele"], "sessions": [23, 38, 40, 41] },
+  { "id": "harpers", "name": "The Harpers", "type": "Secret network", "standing": "want a sit-down with the party",
+    "description": "Loosely linked cells that oppose tyranny and aren't centralized, with discretion as a core principle. Sister Garaele is a member. Their contacts in Neverwinter noticed the party's work against the goblins, the Redbrands, the Lost Mine and the manor and want to meet. No one will ask the party to swear anything. Broc carries Garaele's silver harp pin to show them.", "members": ["sister-garaele"], "sessions": [23, 38, 40, 41, 42] },
   { "id": "lords-alliance", "name": "Lords' Alliance", "type": "Political alliance", "standing": "friendly",
     "description": "Sent Sildar to meet Iarno. Sildar is asking it to aid Phandalin.", "members": ["sildar-hallwinter", "glasstaff"], "sessions": [5, 24] },
   { "id": "rockseekers", "name": "The Rockseeker brothers", "type": "Family", "standing": "allied",

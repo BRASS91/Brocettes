@@ -1,10 +1,20 @@
 [
   {
+    "id": "winter-wolves", "question": "What brought six winter wolves to the Old Mine Road?", "status": "open", "raised": 42,
+    "clues": [
+      { "session": 42, "text": "Travelers have been turning back near the Old Mine Road, Sister Garaele said." },
+      { "session": 42, "text": "No birdsong on the road. The party found a burned-out festival lantern, oversized wolf tracks and the festival goat's ribbon before six winter wolves surrounded them." },
+      { "session": 42, "text": "Winter wolves are monstrosities that follow the winter. After the fight the silence returned, and the party noticed no more nearby." }
+    ],
+    "theories": [], "related": ["old-mine-road", "goat", "drifting-lantern", "sister-garaele"]
+  },
+  {
     "id": "soot-palms", "question": "What is the soot on Levon's, Allyanna's and Blue's palms?", "status": "open", "raised": 41,
     "clues": [
       { "session": 41, "text": "Levon, Allyanna and Blue each woke from the shared dream with soot on one palm. Allyanna's is a small black smudge in the center of her right palm." },
       { "session": 41, "text": "It won't rub or wash off. A pungent miners' cleaning spirit cleaned the rest of Allyanna's hand but left the soot untouched." },
-      { "session": 41, "text": "Caine (Guidance, Arcana 23) found no magic in it and said it doesn't feel like Francis's curse, though the marking isn't normal. His Insight tied it to the shared dream." }
+      { "session": 41, "text": "Caine (Guidance, Arcana 23) found no magic in it and said it doesn't feel like Francis's curse, though the marking isn't normal. His Insight tied it to the shared dream." },
+      { "session": 42, "text": "Sister Garaele examined the soot on Allyanna's and Blue's palms and couldn't identify it. Caine had no luck reaching Chauntea about it. Garaele is writing to the Harpers about the markings and the dream." }
     ],
     "theories": [{ "by": "Caine", "text": "It's linked to the shared dream. Ask Sister Garaele." }], "related": ["phandalin-burning", "levon", "allyanna", "blue", "sister-garaele"]
   },
@@ -24,7 +34,8 @@
       { "session": 40, "text": "When the bell rang a second time everything stopped. Toblen, Trilena, Elsa, Elmina and Sister Garaele stood watching from the square, and a voice spoke all seven names. Broc, Caine, Allyanna, Francis and Vexhar held their tongues; Levon answered loudly and Blue answered to her true name." },
       { "session": 40, "text": "The ground in the square split open and soundless white light rose. The party woke in their beds at the Stonehill Inn to morning light, a faint smell of smoke and an untouched town." },
       { "session": 41, "text": "Levon, Allyanna, Blue and Vexhar say they shared the dream; Francis thought it was just a bad dream. Toblen saw nothing wrong in the inn, and John had no weird dreams." },
-      { "session": 41, "text": "Levon, Allyanna and Blue each woke with soot on one palm (see the soot mystery). Blue was unnerved that someone in her head used her real name." }
+      { "session": 41, "text": "Levon, Allyanna and Blue each woke with soot on one palm (see the soot mystery). Blue was unnerved that someone in her head used her real name." },
+      { "session": 42, "text": "The party described the dream to Sister Garaele, with Blue asking not to be named. Garaele is writing to the Harpers about it by courier." }
     ],
     "theories": [{ "by": "The table", "text": "An omen, or a premonition the whole party shared." }, { "by": "Broc", "text": "A burned pastry caused it." }],
     "related": ["phandalin", "the-listener", "solas"]
@@ -126,10 +137,11 @@
     "id": "goat", "question": "What spooked the goat toward the old mine road?", "status": "open", "raised": 38,
     "clues": [
       { "session": 38, "text": "It let out a cry that didn't sound like a goat and avoided that end of the grounds all day. A bystander said it \"smelled the wolf\"." },
-      { "session": 39, "text": "At the festival's close, one lantern turned against the breeze over the Old Mine Road and winked out." }
+      { "session": 39, "text": "At the festival's close, one lantern turned against the breeze over the Old Mine Road and winked out." },
+      { "session": 42, "text": "On the Old Mine Road, Allyanna found the ribbon the festival goat wore, with goat hairs in the weave, near oversized wolf tracks. Six winter wolves then ambushed the party." }
     ],
-    "theories": [{ "by": "Blue", "text": "It smelled her cooking." }],
-    "related": ["old-mine-road", "drifting-lantern"]
+    "theories": [{ "by": "Blue", "text": "It smelled her cooking." }, { "by": "The party", "text": "Something hunted the goat." }],
+    "related": ["old-mine-road", "drifting-lantern", "winter-wolves", "goat-ribbon"]
   },
   {
     "id": "humming-dwarf", "question": "Who was the humming dwarven woman only Blue could see?", "status": "open", "raised": 39,
@@ -141,8 +153,11 @@
   },
   {
     "id": "drifting-lantern", "question": "Why did one festival lantern turn against the wind over the Old Mine Road?", "status": "open", "raised": 39,
-    "clues": [{ "session": 39, "text": "It stayed aloft after the rest drifted away, turned against the breeze over the Old Mine Road, and winked out." }],
-    "theories": [], "related": ["old-mine-road", "goat"]
+    "clues": [
+      { "session": 39, "text": "It stayed aloft after the rest drifted away, turned against the breeze over the Old Mine Road, and winked out." },
+      { "session": 42, "text": "Blue spotted a burned-out festival lantern on the Old Mine Road, along with wolf tracks and the festival goat's ribbon." }
+    ],
+    "theories": [], "related": ["old-mine-road", "goat", "winter-wolves"]
   },
   {
     "id": "festival-prizes", "question": "Do the festival prizes mean anything?", "status": "open", "raised": 39,

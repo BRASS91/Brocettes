@@ -1,10 +1,11 @@
 {
   "party_name": {
-    "value": null,
-    "note": "Broc proposed \"Broc and the Brocettes\". The rest of the party objected, and it remains an unresolved joke. The group joked again that they've become the Brocettes, a name Broc says he suggested while drunk.",
+    "value": "The Brocettes",
+    "note": "Broc proposed \"Broc and the Brocettes\". The rest of the party objected, and it remains an unresolved joke. The group joked again that they've become the Brocettes, a name Broc says he suggested while drunk. In session 42 the table settled on keeping the name.",
     "sessions": [
       25,
-      40
+      40,
+      42
     ]
   },
   "level": {
@@ -186,9 +187,31 @@
         "session": 41,
         "scene": "Deck of Many Things Lead"
       }
+    },
+    {
+      "from": "sister-garaele",
+      "text": "Write to the Harpers that night by courier about the shared dream and the soot markings, passing on Francis's question about Varron Maelor and Caine's about falling fire like the fire that destroyed his monastery",
+      "sessions": [
+        42
+      ],
+      "source": {
+        "session": 42,
+        "scene": "Dream, Soot, and Harper Letter"
+      }
     }
   ],
   "party_owes": [
+    {
+      "to": "sister-garaele",
+      "text": "Caine offered to help her heal the sick in town",
+      "sessions": [
+        42
+      ],
+      "source": {
+        "session": 42,
+        "scene": "Harper Pin and Old Mine Road Request"
+      }
+    },
     {
       "to": "elmina",
       "text": "Caine to tell Sister Garaele that her items are in stock at Barthen's",
@@ -248,7 +271,8 @@
       "to": "sister-garaele",
       "text": "Keep her Harper identity secret",
       "sessions": [
-        38
+        38,
+        42
       ],
       "source": {
         "session": 38,

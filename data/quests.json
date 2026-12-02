@@ -1,24 +1,35 @@
 [
   {
+    "id": "old-mine-road-trouble", "title": "Trouble on the Old Mine Road", "type": "side", "storyline": null,
+    "status": "active", "giver": "sister-garaele", "started": 42,
+    "summary": "Sister Garaele said travelers have been turning back near the Old Mine Road and asked the party to look into it. In heavy snow the party found no birdsong, a burned-out festival lantern, oversized wolf tracks and the festival goat's ribbon, then killed six winter wolves that ambushed them. No more were nearby. What brought the wolves is still unknown.",
+    "objectives": [
+      { "text": "Look into the Old Mine Road", "done": true },
+      { "text": "Deal with whatever is turning travelers back (six winter wolves killed)", "done": true },
+      { "text": "Tell Sister Garaele what the party found", "done": false }
+    ],
+    "reward": null, "sessions": [42]
+  },
+  {
     "id": "deck-of-many-things", "title": "A Deck of Many Things for Senna", "type": "side", "storyline": null,
     "status": "active", "giver": "senna-goodmeasure", "started": 41,
-    "summary": "Senna Goodmeasure has hunted for a Deck of Many Things for 30 or 40 years. Broc remembers a fellow actor, Stephen, who vanished in Neverwinter after playing cards with a deck of ivory cards. The party agreed to go to Neverwinter, and Paul says a time skip is coming.",
+    "summary": "Senna Goodmeasure has hunted for a Deck of Many Things for 30 or 40 years. Broc remembers a fellow actor, Stephen, who vanished in Neverwinter after playing cards with a deck of ivory cards. The party agreed to go to Neverwinter, and Paul says a time skip is coming. Sister Garaele says the road north is shut until the thaw.",
     "objectives": [
       { "text": "Travel to Neverwinter", "done": false },
       { "text": "Follow Broc's lead on Stephen and the ivory cards", "done": false },
       { "text": "Bring the deck to Senna personally (she'll likely stay in Phandalin)", "done": false }
     ],
-    "reward": "A handsome reward and as many spell scrolls as Broc likes", "sessions": [41]
+    "reward": "A handsome reward and as many spell scrolls as Broc likes", "sessions": [41, 42]
   },
   {
     "id": "caine-falling-fire", "title": "What fell from the sky", "type": "personal", "character": "caine", "storyline": null,
     "status": "active", "giver": null, "started": 0,
-    "summary": "A blazing object fell from the sky and flattened the Monastery of the Dawnstar Path, killing everyone Caine grew up with. There were no tracks, survivors or answers. In session 40 he found a destroyed village with a black stone in a crater and said it had been destroyed in a way similar to his monastery.",
+    "summary": "A blazing object fell from the sky and flattened the Monastery of the Dawnstar Path, killing everyone Caine grew up with. There were no tracks, survivors or answers. In session 40 he found a destroyed village with a black stone in a crater and said it had been destroyed in a way similar to his monastery. In session 42 he asked Sister Garaele to ask the Harpers about falling fire like the fire that destroyed his monastery.",
     "objectives": [
       { "text": "Learn the truth of what fell from the sky", "done": false },
       { "text": "Find a new purpose or home", "done": false }
     ],
-    "reward": null, "sessions": [0, 3, 40]
+    "reward": null, "sessions": [0, 3, 40, 42]
   },
   {
     "id": "find-killthorn-harrow", "title": "Pass word to Killthorn Harrow", "type": "personal", "character": "caine", "storyline": null,
@@ -45,13 +56,14 @@
   {
     "id": "meet-the-harpers", "title": "Sit down with the Harpers", "type": "faction", "storyline": "harpers",
     "status": "active", "giver": "sister-garaele", "started": 38,
-    "summary": "The Harpers have taken an interest in the party and want to talk with Francis about joining or working alongside them. Francis agreed to meet. Keep Garaele's secret. No day or time was ever set, and she wasn't at her shrine in session 41, so the party went to find her at her home.",
+    "summary": "The Harpers' contacts in Neverwinter noticed the party's work against the goblins, the Redbrands, the Lost Mine and the manor and want a sit-down. No one will ask the party to swear anything. After Broc warned it could mean taking orders and Blue said she won't step into another cage, the party agreed to meet them. Sister Garaele gave Broc a silver harp pin to show them, but the road north is shut until the thaw. Keep Garaele's secret.",
     "objectives": [
-      { "text": "Meet Sister Garaele (set for the day after the festival)", "done": false },
-      { "text": "Ask her about the soot on Levon, Allyanna and Blue and the shared dream", "done": false },
-      { "text": "Meet the Harpers", "done": false }
+      { "text": "Meet Sister Garaele (set for the day after the festival)", "done": true },
+      { "text": "Ask her about the soot on Levon, Allyanna and Blue and the shared dream", "done": true },
+      { "text": "Travel to Neverwinter once the road north thaws", "done": false },
+      { "text": "Show Sister Garaele's harp pin and meet the Harpers", "done": false }
     ],
-    "reward": null, "sessions": [38, 39, 40, 41]
+    "reward": null, "sessions": [38, 39, 40, 41, 42]
   },
   {
     "id": "phandalin-festival", "title": "Phandalin's festival", "type": "side", "storyline": null,
@@ -253,7 +265,7 @@
     "id": "francis-varron-maelor", "title": "Captain Varron Maelor", "type": "personal", "character": "francis", "storyline": null,
     "status": "active", "giver": null, "started": 0,
     "summary": "Maelor abandoned Francis's squad to raiders and was promoted for it, and rumor says he was bribed. He lives beneath the shield of rank and reputation, and Francis means to break both. \"Follow what he started or finish him.\"",
-    "objectives": [{ "text": "Break Maelor's rank and reputation", "done": false }], "reward": null, "sessions": [0, 3, 10, 27]
+    "objectives": [{ "text": "Break Maelor's rank and reputation", "done": false }, { "text": "Hear back from the Harpers about Maelor (Francis gave Sister Garaele his name)", "done": false }], "reward": null, "sessions": [0, 3, 10, 27, 42]
   },
   {
     "id": "vexhar-voice", "title": "The voice behind Vexhar's sigil", "type": "personal", "character": "vexhar", "storyline": "the-spider",

@@ -1125,5 +1125,36 @@
     "qotd": null,
     "recap_duty": null,
     "quotes": []
+  },
+  {
+    "number": 42,
+    "title": "Harpers, Snow, and Winter Wolves",
+    "date": "2026-12-01",
+    "overview": "The party opened with the Question of the Day and a recap from Blue Glaucus, then left Barthen's Provisions to visit Sister Garaele about the soot on three palms and the shared dream. Over tea and scones, Sister Garaele explained the Harpers, passed along their wish to meet the party, and gave Broc a silver pin to show them in Neverwinter. She also asked the party to check the Old Mine Road, where travelers have been turning back. On the road they found a burned out festival lantern, wolf tracks, and the festival goat's ribbon before six winter wolves ambushed them. The party killed every wolf, harvested some of them, and carried one body back toward Phandalin.",
+    "where_we_left_off": "The party stands on the Old Mine Road, where the silence has returned. Winter wolves are monstrosities that follow the winter, and the party noticed no more nearby. Francis harvested four winter wolf pelts, six pounds of wolf meat, and one winter wolf tooth. Broc took the ribbon, and Blue used Levitate to carry one wolf body back to Phandalin. The Harper meeting, the Neverwinter search for Stephen and the Deck of Many Things, and the cause of the wolves remain unresolved. The party plans to tell Sister Garaele what they found.",
+    "scenes": [
+      "Meeting Sister Garaele",
+      "Debating the Harpers",
+      "Dream, Soot, and Harper Letter",
+      "Harper Pin and Old Mine Road Request",
+      "Walking the Old Mine Road",
+      "Winter Wolf Ambush"
+    ],
+    "recap": "Last time, the party finally found Sister Garaele, who welcomed them in for tea and scones. The Harpers, she explained, oppose tyranny, have noticed the party's work against the goblins, the Redbrands and the manor, and want a sit-down in Neverwinter once the road north thaws. Broc warned it could mean taking orders, Blue refused to step into another cage, and everyone agreed to hear them out. Garaele couldn't name the soot but promised to write to the Harpers that night, and gave Broc a silver harp pin to treat like a key. Then she asked them to check the Old Mine Road. In heavy snow they found a burned-out festival lantern, huge wolf tracks and the festival goat's ribbon, and six winter wolves closed in. Broc's natural-20 Chromatic Orb roasted two, Francis cut the last in half, and nobody yet knows what brought the wolves.",
+    "big_moments": [
+      "Six winter wolves ambush the party on the Old Mine Road, and all six die",
+      "Broc's natural-20 Chromatic Orb deals 74 fire damage and kills two wolves",
+      "The Harpers ask to meet the party, and Sister Garaele gives Broc a silver Harper pin"
+    ],
+    "qotd": {
+      "question": null,
+      "answers": []
+    },
+    "recap_duty": {
+      "by": "Blue",
+      "how": null,
+      "inspiration": null
+    },
+    "quotes": []
   }
 ]

@@ -8,7 +8,7 @@
   { "id": "lore-spectator-contract", "topic": "The guardian contract", "category": "history",
     "text": "A spectator was summoned for 101 years under a contract signed by Halvard Price in 1385. It expired about five years before the current year, 1491.", "confidence": "confirmed", "sessions": [34] },
   { "id": "lore-harpers", "topic": "The Harpers", "category": "factions",
-    "text": "Loosely linked cells that oppose tyranny.", "confidence": "confirmed", "sessions": [38] },
+    "text": "Loosely linked cells that oppose tyranny. They aren't centralized, discretion is one of their core principles, and they won't ask the party to swear anything.", "confidence": "confirmed", "sessions": [38, 42] },
   { "id": "lore-flameskull", "topic": "Flameskulls", "category": "creatures",
     "text": "The animated remains of a spellcaster that keeps casting after death. It reforms within hours unless its remains are purified with holy water.", "confidence": "confirmed", "sessions": [31] },
   { "id": "lore-aboleth", "topic": "Aboleths", "category": "creatures",
@@ -28,5 +28,11 @@
   { "id": "lore-solas-warning", "topic": "Solas's warning", "category": "religion",
     "text": "Solas's light is thin in the places the party is going. Something wicked lies under the ground and inside some people, and a listener has been listening to Phandalin for a long time.", "confidence": "claimed", "claimed_by": "Solas", "sessions": [40] },
   { "id": "lore-deck-of-many-things", "topic": "The Deck of Many Things", "category": "magic",
-    "text": "A legendary deck of cards. Senna Goodmeasure has hunted for one for 30 or 40 years. Vexhar has heard of it only in passing.", "confidence": "confirmed", "sessions": [41] }
+    "text": "A legendary deck of cards. Senna Goodmeasure has hunted for one for 30 or 40 years. Vexhar has heard of it only in passing.", "confidence": "confirmed", "sessions": [41] },
+  { "id": "lore-winter-wolves", "topic": "Winter wolves", "category": "creatures",
+    "text": "Monstrosities that follow the winter. They breathe cold over groups. Six ambushed the party on the Old Mine Road.", "confidence": "confirmed", "sessions": [42] },
+  { "id": "lore-twin-sisters", "topic": "Twin Sisters", "category": "religion",
+    "text": "A book about Tymora and Beshaba. Sister Garaele has a copy, and Caine recognized it and quoted a passage from it.", "confidence": "confirmed", "sessions": [42] },
+  { "id": "lore-road-north", "topic": "The road north", "category": "geography",
+    "text": "Shut until the thaw, so Neverwinter has to wait.", "confidence": "claimed", "claimed_by": "Sister Garaele", "sessions": [42] }
 ]

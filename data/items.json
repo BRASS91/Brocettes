@@ -74,5 +74,13 @@
   { "id": "gloves-of-thievery", "name": "Gloves of Thievery", "type": "Wondrous item", "holder": "blue", "magical": true,
     "description": "Bought from Senna Goodmeasure for 500 gp.", "found": { "session": 41, "where": "Senna Goodmeasure's cart" } },
   { "id": "healing-potions-41", "name": "Healing potions (4 Healing, 2 Greater Healing)", "type": "Potions", "holder": "party", "magical": true,
-    "description": "Four Potions of Healing for 200 gp, then two Potions of Greater Healing for the party's last 583 gp.", "found": { "session": 41, "where": "Senna Goodmeasure's cart" } }
+    "description": "Four Potions of Healing for 200 gp, then two Potions of Greater Healing for the party's last 583 gp.", "found": { "session": 41, "where": "Senna Goodmeasure's cart" } },
+  { "id": "harper-pin", "name": "Silver Harper pin", "type": "Token", "holder": "broc", "magical": false, "plot": true,
+    "description": "A silver pin shaped like a harp with a crescent moon, to show the Harpers in Neverwinter. Sister Garaele said Broc isn't an official member yet and should treat it like a key. Francis handed it to Broc.", "found": { "session": 42, "where": "Sister Garaele" } },
+  { "id": "healing-potions-42", "name": "Two healing potions", "type": "Potions", "holder": "party", "magical": true,
+    "description": "A gift from Sister Garaele.", "found": { "session": 42, "where": "Sister Garaele" } },
+  { "id": "goat-ribbon", "name": "The festival goat's ribbon", "type": "Clue", "holder": "broc", "magical": false,
+    "description": "The ribbon the festival goat wore, with goat hairs in the weave. Allyanna found it near oversized wolf tracks, and Broc kept it.", "found": { "session": 42, "where": "Old Mine Road" } },
+  { "id": "winter-wolf-spoils", "name": "Winter wolf spoils", "type": "Trade goods", "holder": "francis", "magical": false,
+    "description": "Four winter wolf pelts, six pounds of wolf meat and one winter wolf tooth that Francis harvested. Blue is carrying one whole wolf body back to Phandalin with Levitate.", "found": { "session": 42, "where": "Old Mine Road" } }
 ]

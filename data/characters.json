@@ -73,7 +73,9 @@
       "plus-one-shield",
       "singing-stone-broc",
       "tin-whistle",
-      "wand-of-the-war-mage"
+      "wand-of-the-war-mage",
+      "harper-pin",
+      "goat-ribbon"
     ],
     "personal_quests": [
       "broc-cloaked-patron"
@@ -151,6 +153,30 @@
         "text": "Pointed out that every party member except Blue and Allyanna carries a ladder, then went after Allyanna when she refused to carry one.",
         "sessions": [
           41
+        ]
+      },
+      {
+        "text": "Raised the Harpers with Sister Garaele and learned discretion is one of their core principles. When she left the room he warned the party that joining could mean taking orders, and said he hopes the Harpers can help him learn to control his magic.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Carries Sister Garaele's silver harp pin, handed to him by Francis, to show the Harpers in Neverwinter. She told him he isn't an official member yet and should treat the pin like a key.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Found oversized wolf tracks on the Old Mine Road and kept the festival goat's ribbon.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Against the winter wolves he cast Enlarge on Francis, then rolled a natural 20 on an empowered third-level Chromatic Orb for 74 fire damage, killing two wolves with its bounces, and killed two more with Sorcerer's Burst.",
+        "sessions": [
+          42
         ]
       }
     ],
@@ -340,7 +366,8 @@
       "platinum-filigree-pipe",
       "hollis-rope-bracelet",
       "unwavering-compass",
-      "scringle-portrait"
+      "scringle-portrait",
+      "winter-wolf-spoils"
     ],
     "personal_quests": [
       "francis-varron-maelor",
@@ -421,6 +448,30 @@
         "text": "Surprised John and the Barthen's workers with a drawn sword as a joke, and told John the party is taking over Tresendar Manor.",
         "sessions": [
           41
+        ]
+      },
+      {
+        "text": "Wants to meet the Harpers and said he can make his own choice. He hopes they can help him find Varron Maelor, and gave Sister Garaele the name without saying why.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Handed Sister Garaele's Harper pin to Broc.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Fought the winter wolves at double size under Broc's Enlarge: Vow of Enmity, Talon, a Sentinel reaction when a wolf bit Caine, and a smite. He embedded Talon in one wolf's skull and ended the fight by cutting the last wolf in half.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Harvested four winter wolf pelts, six pounds of wolf meat and one winter wolf tooth.",
+        "sessions": [
+          42
         ]
       }
     ],
@@ -649,6 +700,12 @@
         "sessions": [
           41
         ]
+      },
+      {
+        "text": "Went back to the Stonehill Inn to rest and missed the visit to Sister Garaele and the winter wolf fight.",
+        "sessions": [
+          42
+        ]
       }
     ],
     "first_session": 1,
@@ -837,6 +894,13 @@
           33,
           35
         ]
+      },
+      {
+        "name": "Vexhar Jr. (number five)",
+        "text": "A zombie familiar summoned on the Old Mine Road. A winter wolf killed it.",
+        "sessions": [
+          42
+        ]
       }
     ],
     "notes": [
@@ -888,6 +952,18 @@
         "text": "Agreed to resume making healing potions with Caine.",
         "sessions": [
           41
+        ]
+      },
+      {
+        "text": "Waited outside Sister Garaele's home until she let him in.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Summoned a zombie familiar on the Old Mine Road, which startled Caine. Against the winter wolves he bounced a second-level Chromatic Orb between several of them and used Toll the Dead.",
+        "sessions": [
+          42
         ]
       }
     ],
@@ -1111,6 +1187,24 @@
         "sessions": [
           41
         ]
+      },
+      {
+        "text": "Gave the recap at the start of the session.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Said she would hear the Harpers out but would not put herself in another cage. She asked Sister Garaele not to name her when the dream is passed on.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Spotted a burned-out festival lantern on the Old Mine Road. Against the winter wolves she rerolled a failed save with inspiration, cast Barkskin through the Drowned Pan Flute, used Mantle of Inspiration and Misty Step, and left one wolf near death with Toll the Dead. Afterwards she carried a wolf body back toward Phandalin with Levitate.",
+        "sessions": [
+          42
+        ]
       }
     ],
     "first_session": 15,
@@ -1302,6 +1396,18 @@
         "text": "Declined to carry a ladder and walked away from Barthen's.",
         "sessions": [
           41
+        ]
+      },
+      {
+        "text": "Sister Garaele examined the soot on her palm and couldn't identify it.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Found a ribbon with goat hairs in the weave on the Old Mine Road, the ribbon the festival goat wore. Against the winter wolves she shoved one back with Eldritch Blast and bloodied another with Hex and her greatsword.",
+        "sessions": [
+          42
         ]
       }
     ],
@@ -1547,6 +1653,30 @@
         "text": "Bought a ladder, rope, a piton, a tent and parchment at Barthen's, and cast Aid and Bless on John, Ander and Thistle for their shipment.",
         "sessions": [
           41
+        ]
+      },
+      {
+        "text": "Confirmed to Sister Garaele that he removed Francis's ailment. He recognized Twin Sisters, a book about Tymora and Beshaba, on her shelf and quoted a passage from it.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Had no luck reaching Chauntea about the soot. He asked Sister Garaele to ask the Harpers about falling fire like the fire that destroyed his monastery.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Offered to help Sister Garaele heal the sick in town, and left five silver in her pouch before leaving.",
+        "sessions": [
+          42
+        ]
+      },
+      {
+        "text": "Cast Aid on the way to the Old Mine Road, worried about running low on healing spells. A winter wolf bit his ankle and knocked him prone. He cast Spirit Guardians, stepped between Broc and a wolf, and later cast Mass Healing Word on the party.",
+        "sessions": [
+          42
         ]
       }
     ],
